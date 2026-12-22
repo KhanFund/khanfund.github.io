@@ -1,11 +1,11 @@
 name: Update portfolio prices
 
 # Refreshes data/portfolio.json, which portfolio.html reads.
-# Runs hourly on weekdays while European and US markets are open,
+# Runs every 15 minutes on weekdays while European and US markets are open,
 # and whenever the positions file or the script changes.
 on:
   schedule:
-    - cron: "7 7-21 * * 1-5"
+    - cron: "3,18,33,48 7-21 * * 1-5"
   workflow_dispatch:
   push:
     branches: [main]
@@ -26,6 +26,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Install the Yahoo Finance library
+        run: pip install --quiet yfinance
       - name: Fetch prices and rebuild the figures
         id: prices
         run: python3 scripts/update_portfolio.py
