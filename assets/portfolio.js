@@ -7,7 +7,7 @@
   var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   var LABEL = 'font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #605D5D';
   var BIG = "margin-top: 8px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 34px; line-height: 1.1; white-space: nowrap";
-  var TD = 'padding: 13px 12px 13px 0; border-bottom: 1px solid #D9D4C8; font-size: 15px';
+  var TD = 'padding: 18px 12px 18px 0; border-bottom: 1px solid #D9D4C8; font-size: 15px';
   var RED = '#6A1E26', GREEN = '#2E6B3E';
 
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
@@ -39,7 +39,7 @@
     var roi = d.invested_return_pct != null ? d.invested_return_pct : (d.invested ? d.pnl / d.invested * 100 : 0);  // return on invested capital
     var bench = (d.benchmarks || []).filter(function (b) { return d.positions.every(function (p) { return p.versus && p.versus[b.key]; }); });
     var tile = function (label, big, small) {
-      return '<div class="pft" style="flex: 1 1 220px; padding: 20px 24px 18px">\n' +
+      return '<div class="pft" style="flex: 1 1 220px; padding: 28px 24px 26px">\n' +
         '<div style="' + LABEL + '">' + label + '</div>\n' +
         '<div style="' + BIG + '">' + big + '</div>\n' +
         '<div style="margin-top: 6px; font-size: 13px; line-height: 1.45; color: #605D5D">' + small + '</div>\n</div>';
@@ -71,7 +71,7 @@
     var rows = d.positions.map(function (p) {
       var t = ukTime(p.price_time);
       return '<tr>\n' +
-        '<th scope="row" style="padding: 13px 12px 13px 0; border-bottom: 1px solid #D9D4C8; text-align: left; font-weight: 400"><span style="display: block; font-size: 17px; font-weight: 700; color: #201F1D">' + esc(p.name) + '</span><span style="display: block; margin-top: 4px; white-space: nowrap; ' + LABEL + '">' + esc(p.ticker) + ' · <span style="' + viewStyle(p.view) + '">' + p.view + '</span></span></th>\n' +
+        '<th scope="row" style="padding: 18px 12px 18px 0; border-bottom: 1px solid #D9D4C8; text-align: left; font-weight: 400"><span style="display: block; font-size: 17px; font-weight: 700; color: #201F1D">' + esc(p.name) + '</span><span style="display: block; margin-top: 4px; white-space: nowrap; ' + LABEL + '">' + esc(p.ticker) + ' · <span style="' + viewStyle(p.view) + '">' + p.view + '</span></span></th>\n' +
         '<td style="' + TD + '; color: #444141; white-space: nowrap">' + day(p.entry_date) + '<span style="' + SUB + '">' + commas(p.days_held) + ' days held</span></td>\n' +
         '<td style="' + TD + '; text-align: right; color: #444141">' + price(p.entry_price, p.currency) + '</td>\n' +
         '<td style="' + TD + '; text-align: right; color: #444141">' + price(p.price, p.currency) + '<span style="' + SUB + '">' + t.short + ', ' + t.time + '</span></td>\n' +
@@ -81,14 +81,14 @@
           return '<td style="' + TD + '; text-align: right; font-weight: 700; white-space: nowrap; color: ' + moveColour(v.difference_pts) + '">' + pct(v.difference_pts).replace('%', ' pts') + '<span style="' + SUB + '">index ' + pct(v.index_pct) + '</span></td>\n';
         }).join('') +
         '<td style="' + TD + '; text-align: right; color: #444141">' + money(p.capital, cur) + '<span style="' + SUB + '">' + plain(p.weight_pct) + ' of capital</span></td>\n' +
-        '<td style="padding: 13px 0 13px 0; border-bottom: 1px solid #D9D4C8; font-size: 15px; text-align: right; font-weight: 700' + tone(p.pnl) + '">' + signedMoney(p.pnl, cur) + move(p.return_pct) + '</td>\n</tr>';
+        '<td style="padding: 18px 0 18px 0; border-bottom: 1px solid #D9D4C8; font-size: 15px; text-align: right; font-weight: 700' + tone(p.pnl) + '">' + signedMoney(p.pnl, cur) + move(p.return_pct) + '</td>\n</tr>';
     }).join('\n');
 
-    var blank = '<td style="padding: 12px 12px 12px 0"><br></td>\n';
-    var foot = '<tr>\n<th scope="row" style="padding: 12px 12px 12px 0; text-align: left; font-weight: 400; ' + LABEL + '">Total</th>\n' +
+    var blank = '<td style="padding: 16px 12px 16px 0"><br></td>\n';
+    var foot = '<tr>\n<th scope="row" style="padding: 16px 12px 16px 0; text-align: left; font-weight: 400; ' + LABEL + '">Total</th>\n' +
       blank + blank + blank + blank + bench.map(function () { return blank; }).join('') +
-      '<td style="padding: 12px 12px 12px 0; text-align: right; font-size: 15px; font-weight: 700">' + money(d.invested, cur) + '</td>\n' +
-      '<td style="padding: 12px 0 12px 0; text-align: right; font-size: 15px; font-weight: 700' + tone(d.pnl) + '">' + signedMoney(d.pnl, cur) + move(roi) + '</td>\n</tr>';
+      '<td style="padding: 16px 12px 16px 0; text-align: right; font-size: 15px; font-weight: 700">' + money(d.invested, cur) + '</td>\n' +
+      '<td style="padding: 16px 0 16px 0; text-align: right; font-size: 15px; font-weight: 700' + tone(d.pnl) + '">' + signedMoney(d.pnl, cur) + move(roi) + '</td>\n</tr>';
 
     var note = 'Return is the change in the share price since entry plus dividends, in the share\'s own currency. A short gains when the price falls and pays any dividends. Profit and loss is the capital in the position multiplied by that return, shown with the percentage beneath it. The total\'s percentage is the return on invested capital: total profit and loss divided by the capital in positions.' +
       (bench.length ? ' The index columns show the gap, in percentage points, between each position\'s return and the ' + bench.map(function (b) { return esc(b.name); }).join(' and the ') + ' over the same dates, with the index\'s own return beneath; index returns include dividends.' : '') +
@@ -97,7 +97,7 @@
 
     var intros = d.positions.map(function (p) {
       var link = p.writeup ? '<a href="' + esc(p.writeup) + '">Read the write-up →</a>' : 'Write-up in progress';
-      return '<div style="padding: 16px 0; border-bottom: 1px solid #D9D4C8">\n' +
+      return '<div style="padding: 20px 0; border-bottom: 1px solid #D9D4C8">\n' +
         '<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px"><span style="font-size: 18px; font-weight: 700">' + esc(p.name) + '</span><span style="' + LABEL + '">' + esc(p.ticker) + '</span><span style="font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; ' + viewStyle(p.view) + '">' + p.view + '</span></div>\n' +
         (p.intro ? '<p style="margin: 8px 0 0; font-size: 15px; line-height: 1.65; color: #444141">' + esc(p.intro) + '</p>\n' : '') +
         '<p style="margin: 8px 0 0; font-size: 13px; line-height: 1.5; color: #605D5D">Entered ' + day(p.entry_date) + ' at ' + price(p.entry_price, p.currency) + ' · ' + money(p.capital, cur) + ' · ' + link + '</p>\n</div>';
@@ -105,25 +105,22 @@
 
     var stat = function (label, value, note) {
       return '<div style="flex: 1 1 auto">\n<div style="' + LABEL + '; white-space: nowrap">' + label + '</div>\n' +
-        '<div style="margin-top: 6px; font-family: \'Cormorant Garamond\', Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.1; color: #201F1D">' + value + '</div>\n' +
+        '<div style="margin-top: 6px; font-family: \'Cormorant Garamond\', Georgia, serif; font-weight: 600; font-size: 28px; line-height: 1.1; color: #201F1D">' + value + '</div>\n' +
         (note ? '<div style="margin-top: 4px; font-size: 12px; color: #605D5D">' + note + '</div>\n' : '') + '</div>';
     };
-    var summary = '<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0 64px">\n' +
-      '<div style="flex: 1 1 440px; display: flex; flex-wrap: wrap; gap: 18px 28px; padding: 18px 0 16px">\n' + [
-        stat('Positions', n),
-        stat('Invested capital', money(d.invested, cur), plain(d.gross_pct) + ' of pot'),
-        stat('Return', '<span style="color: ' + moveColour(roi) + '">' + pct(roi) + '</span>', 'on invested capital'),
-        stat('Longs', d.longs),
-        stat('Shorts', d.shorts)
-      ].join('\n') + '\n</div>\n' +
-      '<div style="flex: 1 1 380px">\n' +
+    var summary = '<div style="display: flex; flex-wrap: wrap; gap: 22px 28px; padding: 22px 0 20px; border-bottom: 1px solid #D9D4C8">\n' + [
+      stat('Positions', n),
+      stat('Invested capital', money(d.invested, cur), plain(d.gross_pct) + ' of pot'),
+      stat('Return', '<span style="color: ' + moveColour(roi) + '">' + pct(roi) + '</span>', 'on invested capital'),
+      stat('Longs', d.longs),
+      stat('Shorts', d.shorts)
+    ].join('\n') + '\n</div>\n' +
       d.positions.map(function (p) {
-        return '<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 20px; padding: 13px 0; border-bottom: 1px solid #D9D4C8">\n' +
+        return '<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 20px; padding: 14px 0; border-bottom: 1px solid #D9D4C8">\n' +
           '<span><span style="font-size: 16px; font-weight: 700; color: #201F1D">' + esc(p.name) + '</span> <span style="margin-left: 8px; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; ' + viewStyle(p.view) + '">' + p.view + '</span> <span style="margin-left: 8px; font-size: 12px; color: #605D5D">since ' + day(p.entry_date) + '</span></span>\n' +
           '<span style="font-size: 15px; font-variant-numeric: tabular-nums lining-nums"><span style="font-weight: 700; color: ' + moveColour(p.return_pct) + '">' + pct(p.return_pct) + '</span> <span style="margin-left: 10px; color: #444141">' + signedMoney(p.pnl, cur) + '</span></span>\n</div>\n';
       }).join('') +
-      '<p style="margin: 10px 0 0; font-size: 12px; line-height: 1.5; color: #605D5D">Live paper portfolio of ' + money(d.start_capital, cur) + '. Prices as at ' + u.date + ', ' + u.time + ' UK time.</p>\n' +
-      '</div>\n</div>';
+      '<p style="margin: 12px 0 0; font-size: 12px; line-height: 1.5; color: #605D5D">Live paper portfolio of ' + money(d.start_capital, cur) + '. Prices as at ' + u.date + ', ' + u.time + ' UK time.</p>';
 
     return { tiles: tiles, asof: asof, head: head, rows: rows, foot: foot, note: note, intros: intros, summary: summary };
   }
