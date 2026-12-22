@@ -2,7 +2,8 @@
 
 Source for Hassan Khan's personal site. Plain HTML and CSS, served by GitHub Pages.
 
-- `index.html`, `about.html`, `ideas.html`, `portfolio.html`, `reading.html`: the five pages
+- `index.html` (About me, where the site opens), `ideas.html`, `portfolio.html`, `reading.html`: the four pages
+- `about.html`: sends old links to the front page
 - `404.html`: shown for any address that does not exist
 - `assets/`: shared styles, logo, favicon and the script that draws the portfolio page
 
