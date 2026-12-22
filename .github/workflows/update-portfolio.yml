@@ -1,0 +1,46 @@
+name: Update portfolio prices
+
+# Refreshes data/portfolio.json, which portfolio.html reads.
+# Runs hourly on weekdays while European and US markets are open,
+# and whenever the positions file or the script changes.
+on:
+  schedule:
+    - cron: "7 7-21 * * 1-5"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "data/positions.csv"
+      - "scripts/update_portfolio.py"
+      - ".github/workflows/update-portfolio.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-portfolio
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch prices and rebuild the figures
+        id: prices
+        run: python3 scripts/update_portfolio.py
+        continue-on-error: true
+      - name: Save the new figures
+        run: |
+          if git diff --quiet -- data/portfolio.json; then
+            echo "Nothing to save"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/portfolio.json
+            git commit -m "Update portfolio prices"
+            git push
+          fi
+      - name: Flag a failed price lookup
+        if: steps.prices.outcome == 'failure'
+        run: exit 1
