@@ -7,6 +7,16 @@
  "pnl_pct": 4.0,
  "invested": 150000,
  "invested_return_pct": 26.4,
+ "total_versus": {
+  "sp500": {
+   "index_pct": 20.3,
+   "difference_pts": 6.1
+  },
+  "ftse100": {
+   "index_pct": 21.9,
+   "difference_pts": 4.5
+  }
+ },
  "longs": 1,
  "shorts": 1,
  "ahead": 2,
