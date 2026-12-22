@@ -8,9 +8,9 @@ Source for Hassan Khan's personal site. Plain HTML and CSS, served by GitHub Pag
 
 ## Portfolio page
 
-- `data/positions.csv`: the only file edited by hand. One row per position: name, ticker, price symbols, Long or Short, entry date, entry price, currency, capital and a short introduction.
-- `scripts/update_portfolio.py`: looks up the latest prices and writes `data/portfolio.json`.
-- `.github/workflows/update-portfolio.yml`: runs that script hourly on weekdays, and whenever `positions.csv` changes.
+- `data/positions.csv`: the only file edited by hand. One row per position: name, ticker, Yahoo Finance symbol, Long or Short, entry date, entry price, currency, capital and a short introduction.
+- `scripts/update_portfolio.py`: looks up the latest prices and dividends and writes `data/portfolio.json`.
+- `.github/workflows/update-portfolio.yml`: runs that script every 15 minutes on weekdays, and whenever `positions.csv` changes.
 - `assets/portfolio.js`: reads `data/portfolio.json` and fills in the page.
 
 To add a position, add a row to `data/positions.csv` and commit. To close one, tell Claude or move it by hand: closed positions are not automated yet.
