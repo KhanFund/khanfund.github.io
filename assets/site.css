@@ -1,10 +1,12 @@
 /* khan.fund shared styles. Colours and type follow the HK slide master. */
 body{margin:0;background:#FFFFFF;color:#201F1D;font-family:Lora,Georgia,serif}
 a{color:#7D5411;text-decoration:none}a:hover{color:#6A1E26}
-.nv{display:inline-block;padding:16px 18px 13px;border-bottom:2px solid transparent;margin-bottom:-1px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#605D5D}
+.nv{display:inline-block;padding:16px 16px 13px;border-bottom:2px solid transparent;margin-bottom:-1px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#605D5D}
 .nv:hover{color:#201F1D}
 .nv.on{color:#201F1D;border-bottom-color:#6A1E26}
 .row:hover .rt{color:#6A1E26}
+.t{width:100%;min-width:860px;border-collapse:separate;border-spacing:0;overflow:clip;font-variant-numeric:tabular-nums lining-nums}
+@media (max-width:760px){.pft{flex-basis:100%!important;padding:22px 0!important;border-left:0!important;border-top:1px solid #D9D4C8}.pft:first-child{border-top:0}}
 .bk{display:block;padding:10px 0 2px;font-size:14px;font-weight:700;line-height:1.35;color:#201F1D}
 .cv{display:block;position:relative;aspect-ratio:2 / 3;overflow:hidden;background:#EFEDEA;border:1px solid #D9D4C8}
 .cvt{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:12px;text-align:center;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:17px;line-height:1.25;color:#444141}
