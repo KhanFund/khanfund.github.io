@@ -24,6 +24,11 @@
     var g = {}; f.forEach(function (x) { g[x.type] = x.value; });
     return { date: g.day + ' ' + g.month.replace('Sept', 'Sep') + ' ' + g.year, short: g.day + ' ' + g.month.replace('Sept', 'Sep'), time: g.hour + ':' + g.minute };
   }
+  function divNote(p) {
+    if (!p.dividends) return '';
+    var amount = (SYM[p.currency] || '') + Number(p.dividends).toFixed(2);
+    return '<span style="display: block; margin-top: 4px; font-size: 12px; font-weight: 400; white-space: nowrap; color: #605D5D">' + (p.view === 'Short' ? 'less ' + amount + ' dividends' : 'incl. ' + amount + ' dividends') + '</span>';
+  }
   function tone(n) { return n < 0 ? '; color: ' + RED : ''; }
   function viewStyle(v) { return 'font-weight: 700; color: ' + (v === 'Short' ? RED : '#201F1D'); }
 
@@ -44,7 +49,7 @@
     ].join('\n');
 
     var u = ukTime(d.updated);
-    var asof = 'Prices as at ' + u.date + ', ' + u.time + ' UK time. Delayed market prices, refreshed hourly on trading days. Paper portfolio: no real money is invested.';
+    var asof = 'Prices as at ' + u.date + ', ' + u.time + ' UK time. Delayed market prices, refreshed every 15 minutes on trading days. Paper portfolio: no real money is invested.';
 
     var rows = d.positions.map(function (p) {
       var t = ukTime(p.price_time);
@@ -54,7 +59,7 @@
         '<td style="' + TD + '; color: #444141">' + day(p.entry_date) + '<span style="display: block; margin-top: 4px; font-size: 12px; color: #605D5D">' + commas(p.days_held) + ' days held</span></td>\n' +
         '<td style="' + TD + '; text-align: right; color: #444141">' + price(p.entry_price, p.currency) + '</td>\n' +
         '<td style="' + TD + '; text-align: right; color: #444141">' + price(p.price, p.currency) + '<span style="display: block; margin-top: 4px; font-size: 12px; color: #605D5D">' + t.short + ', ' + t.time + '</span></td>\n' +
-        '<td style="' + TD + '; text-align: right; font-weight: 700' + tone(p.return_pct) + '">' + pct(p.return_pct) + '</td>\n' +
+        '<td style="' + TD + '; text-align: right; font-weight: 700' + tone(p.return_pct) + '">' + pct(p.return_pct) + divNote(p) + '</td>\n' +
         '<td style="' + TD + '; text-align: right; color: #444141">' + money(p.capital, cur) + '<span style="display: block; margin-top: 4px; font-size: 12px; color: #605D5D">' + plain(p.weight_pct) + ' of capital</span></td>\n' +
         '<td style="padding: 18px 0 18px 0; border-bottom: 1px solid #D9D4C8; font-size: 15px; text-align: right; font-weight: 700' + tone(p.pnl) + '">' + signedMoney(p.pnl, cur) + '</td>\n</tr>';
     }).join('\n');
