@@ -1,0 +1,3 @@
+name,ticker,yahoo_symbol,stooq_symbol,view,entry_date,entry_price,currency,capital,intro,writeup
+Nike,NKE,NKE,nke.us,Short,2026-11-09,39.88,USD,50000,A strong operating business with a capital allocation problem.,
+Hensoldt,HAG,HAG.DE,hag.de,Long,2025-05-09,73.50,EUR,100000,"German maker of defence and security sensors, based near Munich. Introduction to follow.",

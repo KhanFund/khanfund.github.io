@@ -1,0 +1,51 @@
+{
+ "currency": "USD",
+ "start_capital": 1000000,
+ "updated": "2026-12-18T21:00Z",
+ "value": 1032860,
+ "pnl": 32860,
+ "pnl_pct": 3.3,
+ "invested": 150000,
+ "longs": 1,
+ "shorts": 1,
+ "ahead": 2,
+ "gross_pct": 15.0,
+ "net_pct": 5.0,
+ "cash_pct": 85.0,
+ "positions": [
+  {
+   "name": "Nike",
+   "ticker": "NKE",
+   "view": "Short",
+   "entry_date": "2026-11-09",
+   "entry_price": 39.88,
+   "currency": "USD",
+   "price": 31.75,
+   "price_time": "2026-12-18T21:00Z",
+   "days_held": 39,
+   "return_pct": 20.4,
+   "capital": 50000,
+   "weight_pct": 5.0,
+   "pnl": 10193,
+   "intro": "A strong operating business with a capital allocation problem.",
+   "writeup": ""
+  },
+  {
+   "name": "Hensoldt",
+   "ticker": "HAG",
+   "view": "Long",
+   "entry_date": "2025-05-09",
+   "entry_price": 73.5,
+   "currency": "EUR",
+   "price": 90.16,
+   "price_time": "2026-12-18T16:35Z",
+   "days_held": 588,
+   "return_pct": 22.7,
+   "capital": 100000,
+   "weight_pct": 10.0,
+   "pnl": 22667,
+   "intro": "German maker of defence and security sensors, based near Munich. Introduction to follow.",
+   "writeup": ""
+  }
+ ]
+}
