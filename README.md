@@ -2,9 +2,17 @@
 
 Source for Hassan Khan's personal site. Plain HTML and CSS, served by GitHub Pages.
 
-- `index.html`, `about.html`, `ideas.html`, `reading.html`: the four pages
+- `index.html`, `about.html`, `ideas.html`, `portfolio.html`, `reading.html`: the five pages
 - `404.html`: shown for any address that does not exist
-- `assets/site.css`: shared styles
-- `assets/`: logo and favicon
+- `assets/`: shared styles, logo, favicon and the script that draws the portfolio page
 
-To change the site, edit a file here and commit. The live site updates within a minute or two.
+## Portfolio page
+
+- `data/positions.csv`: the only file edited by hand. One row per position: name, ticker, price symbols, Long or Short, entry date, entry price, currency, capital and a short introduction.
+- `scripts/update_portfolio.py`: looks up the latest prices and writes `data/portfolio.json`.
+- `.github/workflows/update-portfolio.yml`: runs that script hourly on weekdays, and whenever `positions.csv` changes.
+- `assets/portfolio.js`: reads `data/portfolio.json` and fills in the page.
+
+To add a position, add a row to `data/positions.csv` and commit. To close one, tell Claude or move it by hand: closed positions are not automated yet.
+
+To change the rest of the site, edit a file here and commit. The live site updates about a minute later.
