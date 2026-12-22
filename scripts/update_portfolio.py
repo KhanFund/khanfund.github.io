@@ -17,7 +17,8 @@ Rules
   - Profit or loss = capital x return, in the portfolio currency.
   - Return on invested capital = total profit or loss / capital in positions.
   - Each position is compared with the S&P 500 and the FTSE 100 over the same
-    dates (entry date to now). Index returns include dividends.
+    dates (entry date to now). Index returns include dividends. The total row
+    weights each position's comparison by the capital in it.
   - "This year" figures run from the last close of the previous year.
 
 Run by .github/workflows/update-portfolio.yml. To run by hand: python3 scripts/update_portfolio.py
@@ -206,12 +207,18 @@ def build(rows, prices, indices):
                    "year_pct": round(change_since(indices[key][1], year_start - dt.timedelta(days=1)), 1)}
                   for key, name, _ in BENCHMARKS if key in indices]
     year_pnl = sum(p["year_pnl"] for p in positions) if year_known else None
+    invested_return_pct = round(pnl / invested * 100, 1) if invested else 0.0
+    total_versus = {}  # the index over each position's own dates, weighted by the capital in each position
+    for key in indices:
+        index_pct = round(sum(p["capital"] * p["versus"][key]["index_pct"] for p in positions) / invested, 1) if invested else 0.0
+        total_versus[key] = {"index_pct": index_pct, "difference_pts": round(invested_return_pct - index_pct, 1)}
     return {
         "currency": PORTFOLIO_CURRENCY, "start_capital": START_CAPITAL,
         "updated": max(p["price_time"] for p in positions),
         "value": START_CAPITAL + pnl, "pnl": pnl, "pnl_pct": round(pnl / START_CAPITAL * 100, 1),
         "invested": invested,
-        "invested_return_pct": round(pnl / invested * 100, 1) if invested else 0.0,
+        "invested_return_pct": invested_return_pct,
+        "total_versus": total_versus,
         "longs": sum(p["view"] == "Long" for p in positions), "shorts": sum(p["view"] == "Short" for p in positions),
         "ahead": sum(p["pnl"] > 0 for p in positions),
         "gross_pct": round(invested / START_CAPITAL * 100, 1),
@@ -257,6 +264,7 @@ def main():
     new = build(rows, prices, indices)
     if len(indices) < len(BENCHMARKS) and old.get("benchmarks"):  # an index lookup failed: keep the last comparison shown
         new["benchmarks"], new["benchmark_year_average_pct"] = old["benchmarks"], old.get("benchmark_year_average_pct")
+        new["total_versus"] = old.get("total_versus", {})
         old_versus = {p["ticker"]: p.get("versus", {}) for p in old["positions"]}
         for position in new["positions"]:
             position["versus"] = old_versus.get(position["ticker"], {})
