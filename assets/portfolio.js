@@ -86,7 +86,13 @@
 
     var blank = '<td style="padding: 16px 12px 16px 0"><br></td>\n';
     var foot = '<tr>\n<th scope="row" style="padding: 16px 12px 16px 0; text-align: left; font-weight: 400; ' + LABEL + '">Total</th>\n' +
-      blank + blank + blank + blank + bench.map(function () { return blank; }).join('') +
+      blank + blank + blank +
+      '<td style="padding: 16px 12px 16px 0; text-align: right; font-size: 15px; font-weight: 700' + tone(roi) + '">' + pct(roi) + '</td>\n' +
+      bench.map(function (b) {
+        var weighted = function (pick) { var c = 0, s = 0; d.positions.forEach(function (p) { c += p.capital; s += p.capital * pick(p); }); return c ? s / c : 0; };
+        var v = (d.total_versus && d.total_versus[b.key]) || (function () { var i = weighted(function (p) { return p.versus[b.key].index_pct; }); return { index_pct: i, difference_pts: roi - i }; })();
+        return '<td style="padding: 16px 12px 16px 0; text-align: right; font-size: 15px; font-weight: 700; white-space: nowrap; color: ' + moveColour(v.difference_pts) + '">' + pct(v.difference_pts).replace('%', ' pts') + '<span style="' + SUB + '">index ' + pct(v.index_pct) + '</span></td>\n';
+      }).join('') +
       '<td style="padding: 16px 12px 16px 0; text-align: right; font-size: 15px; font-weight: 700">' + money(d.invested, cur) + '</td>\n' +
       '<td style="padding: 16px 0 16px 0; text-align: right; font-size: 15px; font-weight: 700' + tone(d.pnl) + '">' + signedMoney(d.pnl, cur) + move(roi) + '</td>\n</tr>';
 
