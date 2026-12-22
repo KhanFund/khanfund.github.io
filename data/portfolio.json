@@ -6,12 +6,31 @@
  "pnl": 39540,
  "pnl_pct": 4.0,
  "invested": 150000,
+ "invested_return_pct": 26.4,
  "longs": 1,
  "shorts": 1,
  "ahead": 2,
  "gross_pct": 15.0,
  "net_pct": 5.0,
  "cash_pct": 85.0,
+ "year": 2026,
+ "year_pnl": 38996,
+ "year_return_pct": 26.0,
+ "benchmarks": [
+  {
+   "key": "sp500",
+   "name": "S&P 500",
+   "symbol": "^SP500TR",
+   "year_pct": 8.1
+  },
+  {
+   "key": "ftse100",
+   "name": "FTSE 100",
+   "symbol": "CUKX.L",
+   "year_pct": 12.0
+  }
+ ],
+ "benchmark_year_average_pct": 10.1,
  "positions": [
   {
    "name": "Nike",
@@ -28,6 +47,19 @@
    "capital": 50000,
    "weight_pct": 5.0,
    "pnl": 8588,
+   "year_base": null,
+   "year_dividends": 0.41,
+   "year_pnl": 8588,
+   "versus": {
+    "sp500": {
+     "index_pct": -2.9,
+     "difference_pts": 20.1
+    },
+    "ftse100": {
+     "index_pct": 0.2,
+     "difference_pts": 17.0
+    }
+   },
    "intro": "A strong operating business with a capital allocation problem.",
    "writeup": ""
   },
@@ -46,6 +78,19 @@
    "capital": 100000,
    "weight_pct": 10.0,
    "pnl": 30952,
+   "year_base": 73.4000015258789,
+   "year_dividends": 0.55,
+   "year_pnl": 30408,
+   "versus": {
+    "sp500": {
+     "index_pct": 31.9,
+     "difference_pts": -0.9
+    },
+    "ftse100": {
+     "index_pct": 32.7,
+     "difference_pts": -1.7
+    }
+   },
    "intro": "German maker of defence and security sensors, based near Munich. Introduction to follow.",
    "writeup": ""
   }
