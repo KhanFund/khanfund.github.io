@@ -1,20 +1,20 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-23T15:22Z",
- "value": 1041188,
- "pnl": 41188,
+ "updated": "2026-12-23T16:16Z",
+ "value": 1041332,
+ "pnl": 41332,
  "pnl_pct": 4.1,
  "invested": 150000,
- "invested_return_pct": 27.5,
+ "invested_return_pct": 27.6,
  "total_versus": {
   "sp500": {
    "index_pct": 20.3,
-   "difference_pts": 7.2
+   "difference_pts": 7.3
   },
   "ftse100": {
-   "index_pct": 23.6,
-   "difference_pts": 3.9
+   "index_pct": 23.4,
+   "difference_pts": 4.2
   }
  },
  "longs": 1,
@@ -24,8 +24,8 @@
  "net_pct": 5.0,
  "cash_pct": 85.0,
  "year": 2026,
- "year_pnl": 40643,
- "year_return_pct": 27.1,
+ "year_pnl": 40787,
+ "year_return_pct": 27.2,
  "benchmarks": [
   {
    "key": "sp500",
@@ -37,10 +37,10 @@
    "key": "ftse100",
    "name": "FTSE 100",
    "symbol": "CUKX.L",
-   "year_pct": 13.7
+   "year_pct": 13.4
   }
  ],
- "benchmark_year_average_pct": 10.9,
+ "benchmark_year_average_pct": 10.8,
  "positions": [
   {
    "name": "Nike",
@@ -49,24 +49,24 @@
    "entry_date": "2026-11-09",
    "entry_price": 39.88,
    "currency": "USD",
-   "price": 32.37,
-   "price_time": "2026-12-23T15:22Z",
+   "price": 32.45,
+   "price_time": "2026-12-23T16:16Z",
    "days_held": 44,
    "dividends": 0.41,
-   "return_pct": 17.8,
+   "return_pct": 17.6,
    "capital": 50000,
    "weight_pct": 5.0,
-   "pnl": 8902,
+   "pnl": 8801,
    "year_base": null,
    "year_dividends": 0.41,
-   "year_pnl": 8902,
+   "year_pnl": 8801,
    "versus": {
     "sp500": {
-     "index_pct": -2.9,
-     "difference_pts": 20.7
+     "index_pct": -2.8,
+     "difference_pts": 20.4
     },
     "ftse100": {
-     "index_pct": 1.7,
+     "index_pct": 1.5,
      "difference_pts": 16.1
     }
    },
@@ -80,25 +80,25 @@
    "entry_date": "2025-05-09",
    "entry_price": 73.5,
    "currency": "EUR",
-   "price": 96.18,
-   "price_time": "2026-12-23T15:06Z",
+   "price": 96.36,
+   "price_time": "2026-12-23T16:01Z",
    "days_held": 593,
    "dividends": 1.05,
-   "return_pct": 32.3,
+   "return_pct": 32.5,
    "capital": 100000,
    "weight_pct": 10.0,
-   "pnl": 32286,
+   "pnl": 32531,
    "year_base": 73.4,
    "year_dividends": 0.55,
-   "year_pnl": 31741,
+   "year_pnl": 31986,
    "versus": {
     "sp500": {
      "index_pct": 31.9,
-     "difference_pts": 0.4
+     "difference_pts": 0.6
     },
     "ftse100": {
-     "index_pct": 34.6,
-     "difference_pts": -2.3
+     "index_pct": 34.4,
+     "difference_pts": -1.9
     }
    },
    "intro": "German maker of defence and security sensors, based near Munich. Introduction to follow.",
