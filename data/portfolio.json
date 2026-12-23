@@ -1,20 +1,20 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-23T16:16Z",
- "value": 1041332,
- "pnl": 41332,
+ "updated": "2026-12-23T17:02Z",
+ "value": 1040874,
+ "pnl": 40874,
  "pnl_pct": 4.1,
  "invested": 150000,
- "invested_return_pct": 27.6,
+ "invested_return_pct": 27.2,
  "total_versus": {
   "sp500": {
-   "index_pct": 20.3,
-   "difference_pts": 7.3
+   "index_pct": 20.5,
+   "difference_pts": 6.7
   },
   "ftse100": {
-   "index_pct": 23.4,
-   "difference_pts": 4.2
+   "index_pct": 23.3,
+   "difference_pts": 3.9
   }
  },
  "longs": 1,
@@ -24,23 +24,23 @@
  "net_pct": 5.0,
  "cash_pct": 85.0,
  "year": 2026,
- "year_pnl": 40787,
- "year_return_pct": 27.2,
+ "year_pnl": 40330,
+ "year_return_pct": 26.9,
  "benchmarks": [
   {
    "key": "sp500",
    "name": "S&P 500",
    "symbol": "^SP500TR",
-   "year_pct": 8.2
+   "year_pct": 8.4
   },
   {
    "key": "ftse100",
    "name": "FTSE 100",
    "symbol": "CUKX.L",
-   "year_pct": 13.4
+   "year_pct": 13.3
   }
  ],
- "benchmark_year_average_pct": 10.8,
+ "benchmark_year_average_pct": 10.9,
  "positions": [
   {
    "name": "Nike",
@@ -49,25 +49,25 @@
    "entry_date": "2026-11-09",
    "entry_price": 39.88,
    "currency": "USD",
-   "price": 32.45,
-   "price_time": "2026-12-23T16:16Z",
+   "price": 32.642,
+   "price_time": "2026-12-23T17:02Z",
    "days_held": 44,
    "dividends": 0.41,
-   "return_pct": 17.6,
+   "return_pct": 17.1,
    "capital": 50000,
    "weight_pct": 5.0,
-   "pnl": 8801,
+   "pnl": 8561,
    "year_base": null,
    "year_dividends": 0.41,
-   "year_pnl": 8801,
+   "year_pnl": 8561,
    "versus": {
     "sp500": {
-     "index_pct": -2.8,
-     "difference_pts": 20.4
+     "index_pct": -2.7,
+     "difference_pts": 19.8
     },
     "ftse100": {
-     "index_pct": 1.5,
-     "difference_pts": 16.1
+     "index_pct": 1.4,
+     "difference_pts": 15.7
     }
    },
    "intro": "A strong operating business with a capital allocation problem.",
@@ -80,24 +80,24 @@
    "entry_date": "2025-05-09",
    "entry_price": 73.5,
    "currency": "EUR",
-   "price": 96.36,
-   "price_time": "2026-12-23T16:01Z",
+   "price": 96.2,
+   "price_time": "2026-12-23T16:36Z",
    "days_held": 593,
    "dividends": 1.05,
-   "return_pct": 32.5,
+   "return_pct": 32.3,
    "capital": 100000,
    "weight_pct": 10.0,
-   "pnl": 32531,
+   "pnl": 32313,
    "year_base": 73.4,
    "year_dividends": 0.55,
-   "year_pnl": 31986,
+   "year_pnl": 31769,
    "versus": {
     "sp500": {
-     "index_pct": 31.9,
-     "difference_pts": 0.6
+     "index_pct": 32.1,
+     "difference_pts": 0.2
     },
     "ftse100": {
-     "index_pct": 34.4,
+     "index_pct": 34.2,
      "difference_pts": -1.9
     }
    },
