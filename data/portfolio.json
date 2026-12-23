@@ -1,9 +1,9 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-23T12:29Z",
- "value": 1039949,
- "pnl": 39949,
+ "updated": "2026-12-23T13:29Z",
+ "value": 1039840,
+ "pnl": 39840,
  "pnl_pct": 4.0,
  "invested": 150000,
  "invested_return_pct": 26.6,
@@ -24,8 +24,8 @@
  "net_pct": 5.0,
  "cash_pct": 85.0,
  "year": 2026,
- "year_pnl": 39404,
- "year_return_pct": 26.3,
+ "year_pnl": 39295,
+ "year_return_pct": 26.2,
  "benchmarks": [
   {
    "key": "sp500",
@@ -80,25 +80,25 @@
    "entry_date": "2025-05-09",
    "entry_price": 73.5,
    "currency": "EUR",
-   "price": 95.5,
-   "price_time": "2026-12-23T12:29Z",
+   "price": 95.42,
+   "price_time": "2026-12-23T13:29Z",
    "days_held": 593,
    "dividends": 1.05,
-   "return_pct": 31.4,
+   "return_pct": 31.3,
    "capital": 100000,
    "weight_pct": 10.0,
-   "pnl": 31361,
+   "pnl": 31252,
    "year_base": 73.4,
    "year_dividends": 0.55,
-   "year_pnl": 30816,
+   "year_pnl": 30707,
    "versus": {
     "sp500": {
      "index_pct": 32.4,
-     "difference_pts": -1.0
+     "difference_pts": -1.1
     },
     "ftse100": {
      "index_pct": 34.1,
-     "difference_pts": -2.7
+     "difference_pts": -2.8
     }
    },
    "intro": "German maker of defence and security sensors, based near Munich. Introduction to follow.",
