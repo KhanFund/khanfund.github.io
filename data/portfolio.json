@@ -1,20 +1,20 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-23T19:24Z",
- "value": 1040644,
- "pnl": 40644,
+ "updated": "2026-12-23T20:07Z",
+ "value": 1040726,
+ "pnl": 40726,
  "pnl_pct": 4.1,
  "invested": 150000,
- "invested_return_pct": 27.1,
+ "invested_return_pct": 27.2,
  "total_versus": {
   "sp500": {
-   "index_pct": 20.9,
+   "index_pct": 21.0,
    "difference_pts": 6.2
   },
   "ftse100": {
    "index_pct": 23.3,
-   "difference_pts": 3.8
+   "difference_pts": 3.9
   }
  },
  "longs": 1,
@@ -24,14 +24,14 @@
  "net_pct": 5.0,
  "cash_pct": 85.0,
  "year": 2026,
- "year_pnl": 40100,
- "year_return_pct": 26.7,
+ "year_pnl": 40182,
+ "year_return_pct": 26.8,
  "benchmarks": [
   {
    "key": "sp500",
    "name": "S&P 500",
    "symbol": "^SP500TR",
-   "year_pct": 8.7
+   "year_pct": 8.8
   },
   {
    "key": "ftse100",
@@ -40,7 +40,7 @@
    "year_pct": 13.3
   }
  ],
- "benchmark_year_average_pct": 11.0,
+ "benchmark_year_average_pct": 11.1,
  "positions": [
   {
    "name": "Nike",
@@ -49,25 +49,25 @@
    "entry_date": "2026-11-09",
    "entry_price": 39.88,
    "currency": "USD",
-   "price": 32.825,
-   "price_time": "2026-12-23T19:24Z",
+   "price": 32.76,
+   "price_time": "2026-12-23T20:07Z",
    "days_held": 44,
    "dividends": 0.41,
-   "return_pct": 16.7,
+   "return_pct": 16.8,
    "capital": 50000,
    "weight_pct": 5.0,
-   "pnl": 8331,
+   "pnl": 8413,
    "year_base": null,
    "year_dividends": 0.41,
-   "year_pnl": 8331,
+   "year_pnl": 8413,
    "versus": {
     "sp500": {
-     "index_pct": -2.4,
+     "index_pct": -2.3,
      "difference_pts": 19.1
     },
     "ftse100": {
      "index_pct": 1.4,
-     "difference_pts": 15.3
+     "difference_pts": 15.4
     }
    },
    "intro": "A strong operating business with a capital allocation problem.",
@@ -93,8 +93,8 @@
    "year_pnl": 31769,
    "versus": {
     "sp500": {
-     "index_pct": 32.6,
-     "difference_pts": -0.3
+     "index_pct": 32.7,
+     "difference_pts": -0.4
     },
     "ftse100": {
      "index_pct": 34.2,
