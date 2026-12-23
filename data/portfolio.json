@@ -1,20 +1,20 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-23T10:57Z",
- "value": 1038996,
- "pnl": 38996,
- "pnl_pct": 3.9,
+ "updated": "2026-12-23T11:34Z",
+ "value": 1039540,
+ "pnl": 39540,
+ "pnl_pct": 4.0,
  "invested": 150000,
- "invested_return_pct": 26.0,
+ "invested_return_pct": 26.4,
  "total_versus": {
   "sp500": {
    "index_pct": 20.8,
-   "difference_pts": 5.2
+   "difference_pts": 5.6
   },
   "ftse100": {
-   "index_pct": 22.9,
-   "difference_pts": 3.1
+   "index_pct": 23.1,
+   "difference_pts": 3.3
   }
  },
  "longs": 1,
@@ -24,8 +24,8 @@
  "net_pct": 5.0,
  "cash_pct": 85.0,
  "year": 2026,
- "year_pnl": 38452,
- "year_return_pct": 25.6,
+ "year_pnl": 38996,
+ "year_return_pct": 26.0,
  "benchmarks": [
   {
    "key": "sp500",
@@ -37,7 +37,7 @@
    "key": "ftse100",
    "name": "FTSE 100",
    "symbol": "CUKX.L",
-   "year_pct": 12.9
+   "year_pct": 13.1
   }
  ],
  "benchmark_year_average_pct": 10.8,
@@ -66,8 +66,8 @@
      "difference_pts": 19.7
     },
     "ftse100": {
-     "index_pct": 1.1,
-     "difference_pts": 16.1
+     "index_pct": 1.2,
+     "difference_pts": 16.0
     }
    },
    "intro": "A strong operating business with a capital allocation problem.",
@@ -80,25 +80,25 @@
    "entry_date": "2025-05-09",
    "entry_price": 73.5,
    "currency": "EUR",
-   "price": 94.8,
-   "price_time": "2026-12-23T10:57Z",
+   "price": 95.2,
+   "price_time": "2026-12-23T11:34Z",
    "days_held": 593,
    "dividends": 1.05,
-   "return_pct": 30.4,
+   "return_pct": 31.0,
    "capital": 100000,
    "weight_pct": 10.0,
-   "pnl": 30408,
+   "pnl": 30952,
    "year_base": 73.4,
    "year_dividends": 0.55,
-   "year_pnl": 29864,
+   "year_pnl": 30408,
    "versus": {
     "sp500": {
      "index_pct": 32.4,
-     "difference_pts": -2.0
+     "difference_pts": -1.4
     },
     "ftse100": {
-     "index_pct": 33.8,
-     "difference_pts": -3.4
+     "index_pct": 34.0,
+     "difference_pts": -3.0
     }
    },
    "intro": "German maker of defence and security sensors, based near Munich. Introduction to follow.",
