@@ -13,8 +13,8 @@
    "difference_pts": 4.6
   },
   "ftse100": {
-   "index_pct": 23.3,
-   "difference_pts": 3.4
+   "index_pct": 23.6,
+   "difference_pts": 3.1
   }
  },
  "longs": 1,
@@ -37,10 +37,10 @@
    "key": "ftse100",
    "name": "FTSE 100",
    "symbol": "CUKX.L",
-   "year_pct": 13.3
+   "year_pct": 13.7
   }
  ],
- "benchmark_year_average_pct": 11.6,
+ "benchmark_year_average_pct": 11.8,
  "positions": [
   {
    "name": "Nike",
@@ -66,8 +66,8 @@
      "difference_pts": 16.9
     },
     "ftse100": {
-     "index_pct": 1.4,
-     "difference_pts": 14.1
+     "index_pct": 1.7,
+     "difference_pts": 13.8
     }
    },
    "intro": "A strong operating business with a capital allocation problem.",
@@ -97,8 +97,8 @@
      "difference_pts": -1.6
     },
     "ftse100": {
-     "index_pct": 34.2,
-     "difference_pts": -1.9
+     "index_pct": 34.6,
+     "difference_pts": -2.3
     }
    },
    "intro": "German maker of defence and security sensors, based near Munich. Introduction to follow.",
