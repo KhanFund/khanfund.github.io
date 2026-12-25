@@ -16,4 +16,8 @@ Source for Hassan Khan's personal site. Plain HTML and CSS, served by GitHub Pag
 
 To add a position, add a row to `data/positions.csv` and commit. To close one, tell Claude or move it by hand: closed positions are not automated yet.
 
+## Recent tweets
+
+- `data/tweets.json`: the three most recent tweets from @FinBusTweets, newest first. The front page reads this file and draws the "Recent tweets" rows from it. Claude refreshes it on a schedule; to change a tweet by hand, edit the file and commit.
+
 To change the rest of the site, edit a file here and commit. The live site updates about a minute later.

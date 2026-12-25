@@ -114,7 +114,11 @@
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 700; font-size: 22px; line-height: 1.2; letter-spacing: 0.08em; text-transform: uppercase; color: #7D5411">Recent tweets</h2>
 <span style="font-size: 11px; line-height: 1.4; letter-spacing: 0.14em; text-transform: uppercase; color: #605D5D">X · @FinBusTweets</span>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 0 40px">
+<div id="tweets" style="display: flex; flex-wrap: wrap; gap: 0 40px">
+<a class="row" href="https://x.com/FinBusTweets/status/2136022828516594081" style="flex: 1 1 280px; display: block; padding: 20px 0 4px; border-top: 1px solid #D9D4C8; color: #201F1D">
+<span style="display: block; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #605D5D; margin-bottom: 8px">24 December 2026</span>
+<span class="rt" style="display: block; font-size: 15px; line-height: 1.6; color: #444141">With BYD being a public company, the worlds top electric vehicle manufacturer despite being shut out of the US, think it might be worth doing some analysis on BYD as an investment. How much runway has it got to further grow in foreign markets, what’s its market share in China?</span>
+</a>
 <a class="row" href="https://x.com/FinBusTweets/status/2098349584317644818" style="flex: 1 1 280px; display: block; padding: 20px 0 4px; border-top: 1px solid #D9D4C8; color: #201F1D">
 <span style="display: block; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #605D5D; margin-bottom: 8px">11 September 2026</span>
 <span class="rt" style="display: block; font-size: 15px; line-height: 1.6; color: #444141">Curious to see whether the iPhone Duo cannibalises some of the iPad minis sales. Don’t see why you’d need both devices. Frankly, struggle to see why the average user would need an iPad and a $2,000 foldable iPhone</span>
@@ -122,10 +126,6 @@
 <a class="row" href="https://x.com/FinBusTweets/status/2065611600652845454" style="flex: 1 1 280px; display: block; padding: 20px 0 4px; border-top: 1px solid #D9D4C8; color: #201F1D">
 <span style="display: block; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #605D5D; margin-bottom: 8px">13 June 2026</span>
 <span class="rt" style="display: block; font-size: 15px; line-height: 1.6; color: #444141">&gt;100x EV / Revenue, I would love to see the expression on everyone’s faces when the initial valuation target was read out on the call as there’s no way musk didn’t hand hold every MD at the risk of losing tens of millions in fees to get there</span>
-</a>
-<a class="row" href="https://x.com/FinBusTweets/status/2057578335308296482" style="flex: 1 1 280px; display: block; padding: 20px 0 4px; border-top: 1px solid #D9D4C8; color: #201F1D">
-<span style="display: block; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #605D5D; margin-bottom: 8px">21 May 2026</span>
-<span class="rt" style="display: block; font-size: 15px; line-height: 1.6; color: #444141">Does private equity go wrong occasionally? Yes. Does that mean historically they haven’t added value, have only had negative outcomes and don’t provide at times much needed capital and governance to struggling businesses?</span>
 </a>
 </div>
 <a href="https://x.com/FinBusTweets" style="display: inline-block; padding: 20px 0 0; font-size: 11px; line-height: 1.4; letter-spacing: 0.14em; text-transform: uppercase">More on X →</a>
@@ -139,6 +139,37 @@
 
 </div>
 </div>
+<script>
+/* Recent tweets: reads data/tweets.json and redraws the three rows above. If the file cannot be read, the rows already on the page stay. */
+(function () {
+  var box = document.getElementById('tweets');
+  if (!box || !window.fetch) return;
+  var months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  function span(css, text) { var el = document.createElement('span'); el.style.cssText = css; el.textContent = text; return el; }
+  fetch('data/tweets.json?t=' + Date.now(), { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (d) {
+      var rows = (d.tweets || []).filter(function (t) {
+        return t && /^\d+$/.test(t.id) && /^\d{4}-\d{2}-\d{2}$/.test(t.date) && typeof t.text === 'string' && t.text.trim();
+      }).slice(0, 3).map(function (t) {
+        var p = t.date.split('-');
+        var a = document.createElement('a');
+        a.className = 'row';
+        a.href = 'https://x.com/FinBusTweets/status/' + t.id;
+        a.style.cssText = 'flex: 1 1 280px; display: block; padding: 20px 0 4px; border-top: 1px solid #D9D4C8; color: #201F1D';
+        a.appendChild(span('display: block; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #605D5D; margin-bottom: 8px', Number(p[2]) + ' ' + months[Number(p[1]) - 1] + ' ' + p[0]));
+        var body = span('display: block; font-size: 15px; line-height: 1.6; color: #444141', t.text.replace(/\s+/g, ' ').trim());
+        body.className = 'rt';
+        a.appendChild(body);
+        return a;
+      });
+      if (rows.length !== 3) return;
+      box.textContent = '';
+      rows.forEach(function (a) { box.appendChild(a); });
+    })
+    .catch(function () { /* keep the tweets already on the page */ });
+})();
+</script>
 <script src="assets/portfolio.js?v=3139b515"></script>
 </body>
 </html>
