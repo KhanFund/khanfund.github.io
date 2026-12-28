@@ -1,20 +1,20 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-28T15:15Z",
- "value": 1041883,
- "pnl": 41883,
+ "updated": "2026-12-28T15:59Z",
+ "value": 1042147,
+ "pnl": 42147,
  "pnl_pct": 4.2,
  "invested": 150000,
- "invested_return_pct": 27.9,
+ "invested_return_pct": 28.1,
  "total_versus": {
   "sp500": {
-   "index_pct": 21.8,
-   "difference_pts": 6.1
+   "index_pct": 21.5,
+   "difference_pts": 6.6
   },
   "ftse100": {
    "index_pct": 23.8,
-   "difference_pts": 4.1
+   "difference_pts": 4.3
   }
  },
  "longs": 1,
@@ -24,14 +24,14 @@
  "net_pct": 5.0,
  "cash_pct": 85.0,
  "year": 2026,
- "year_pnl": 41338,
- "year_return_pct": 27.6,
+ "year_pnl": 41602,
+ "year_return_pct": 27.7,
  "benchmarks": [
   {
    "key": "sp500",
    "name": "S&P 500",
    "symbol": "^SP500TR",
-   "year_pct": 9.5
+   "year_pct": 9.2
   },
   {
    "key": "ftse100",
@@ -40,7 +40,7 @@
    "year_pct": 13.8
   }
  ],
- "benchmark_year_average_pct": 11.7,
+ "benchmark_year_average_pct": 11.5,
  "positions": [
   {
    "name": "Nike",
@@ -49,25 +49,25 @@
    "entry_date": "2026-11-09",
    "entry_price": 39.88,
    "currency": "USD",
-   "price": 33.66,
-   "price_time": "2026-12-28T15:15Z",
+   "price": 33.45,
+   "price_time": "2026-12-28T15:59Z",
    "days_held": 49,
    "dividends": 0.41,
-   "return_pct": 14.6,
+   "return_pct": 15.1,
    "capital": 50000,
    "weight_pct": 5.0,
-   "pnl": 7284,
+   "pnl": 7548,
    "year_base": null,
    "year_dividends": 0.41,
-   "year_pnl": 7284,
+   "year_pnl": 7548,
    "versus": {
     "sp500": {
-     "index_pct": -1.7,
-     "difference_pts": 16.3
+     "index_pct": -1.9,
+     "difference_pts": 17.0
     },
     "ftse100": {
      "index_pct": 1.8,
-     "difference_pts": 12.8
+     "difference_pts": 13.3
     }
    },
    "intro": "A strong operating business with a capital allocation problem.",
@@ -81,7 +81,7 @@
    "entry_price": 73.5,
    "currency": "EUR",
    "price": 97.88,
-   "price_time": "2026-12-28T15:00Z",
+   "price_time": "2026-12-28T15:44Z",
    "days_held": 598,
    "dividends": 1.05,
    "return_pct": 34.6,
@@ -93,8 +93,8 @@
    "year_pnl": 34054,
    "versus": {
     "sp500": {
-     "index_pct": 33.5,
-     "difference_pts": 1.1
+     "index_pct": 33.2,
+     "difference_pts": 1.4
     },
     "ftse100": {
      "index_pct": 34.8,
