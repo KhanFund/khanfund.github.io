@@ -1,20 +1,20 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-28T14:04Z",
- "value": 1042211,
- "pnl": 42211,
+ "updated": "2026-12-28T15:15Z",
+ "value": 1041883,
+ "pnl": 41883,
  "pnl_pct": 4.2,
  "invested": 150000,
- "invested_return_pct": 28.1,
+ "invested_return_pct": 27.9,
  "total_versus": {
   "sp500": {
-   "index_pct": 22.1,
-   "difference_pts": 6.0
+   "index_pct": 21.8,
+   "difference_pts": 6.1
   },
   "ftse100": {
    "index_pct": 23.8,
-   "difference_pts": 4.3
+   "difference_pts": 4.1
   }
  },
  "longs": 1,
@@ -24,14 +24,14 @@
  "net_pct": 5.0,
  "cash_pct": 85.0,
  "year": 2026,
- "year_pnl": 41666,
- "year_return_pct": 27.8,
+ "year_pnl": 41338,
+ "year_return_pct": 27.6,
  "benchmarks": [
   {
    "key": "sp500",
    "name": "S&P 500",
    "symbol": "^SP500TR",
-   "year_pct": 9.8
+   "year_pct": 9.5
   },
   {
    "key": "ftse100",
@@ -40,7 +40,7 @@
    "year_pct": 13.8
   }
  ],
- "benchmark_year_average_pct": 11.8,
+ "benchmark_year_average_pct": 11.7,
  "positions": [
   {
    "name": "Nike",
@@ -49,25 +49,25 @@
    "entry_date": "2026-11-09",
    "entry_price": 39.88,
    "currency": "USD",
-   "price": 33.29,
-   "price_time": "2026-12-24T18:00Z",
-   "days_held": 45,
+   "price": 33.66,
+   "price_time": "2026-12-28T15:15Z",
+   "days_held": 49,
    "dividends": 0.41,
-   "return_pct": 15.5,
+   "return_pct": 14.6,
    "capital": 50000,
    "weight_pct": 5.0,
-   "pnl": 7748,
+   "pnl": 7284,
    "year_base": null,
    "year_dividends": 0.41,
-   "year_pnl": 7748,
+   "year_pnl": 7284,
    "versus": {
     "sp500": {
-     "index_pct": -1.4,
-     "difference_pts": 16.9
+     "index_pct": -1.7,
+     "difference_pts": 16.3
     },
     "ftse100": {
      "index_pct": 1.8,
-     "difference_pts": 13.7
+     "difference_pts": 12.8
     }
    },
    "intro": "A strong operating business with a capital allocation problem.",
@@ -80,25 +80,25 @@
    "entry_date": "2025-05-09",
    "entry_price": 73.5,
    "currency": "EUR",
-   "price": 97.78,
-   "price_time": "2026-12-28T14:04Z",
+   "price": 97.88,
+   "price_time": "2026-12-28T15:00Z",
    "days_held": 598,
    "dividends": 1.05,
-   "return_pct": 34.5,
+   "return_pct": 34.6,
    "capital": 100000,
    "weight_pct": 10.0,
-   "pnl": 34463,
+   "pnl": 34599,
    "year_base": 73.4,
    "year_dividends": 0.55,
-   "year_pnl": 33918,
+   "year_pnl": 34054,
    "versus": {
     "sp500": {
-     "index_pct": 33.9,
-     "difference_pts": 0.6
+     "index_pct": 33.5,
+     "difference_pts": 1.1
     },
     "ftse100": {
      "index_pct": 34.8,
-     "difference_pts": -0.3
+     "difference_pts": -0.2
     }
    },
    "intro": "German maker of defence and security sensors, based near Munich. Introduction to follow.",
