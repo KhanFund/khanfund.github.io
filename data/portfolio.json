@@ -1,20 +1,20 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-28T16:45Z",
- "value": 1042169,
- "pnl": 42169,
+ "updated": "2026-12-28T17:29Z",
+ "value": 1042058,
+ "pnl": 42058,
  "pnl_pct": 4.2,
  "invested": 150000,
- "invested_return_pct": 28.1,
+ "invested_return_pct": 28.0,
  "total_versus": {
   "sp500": {
-   "index_pct": 21.6,
-   "difference_pts": 6.5
+   "index_pct": 21.8,
+   "difference_pts": 6.2
   },
   "ftse100": {
    "index_pct": 23.8,
-   "difference_pts": 4.3
+   "difference_pts": 4.2
   }
  },
  "longs": 1,
@@ -24,14 +24,14 @@
  "net_pct": 5.0,
  "cash_pct": 85.0,
  "year": 2026,
- "year_pnl": 41625,
- "year_return_pct": 27.8,
+ "year_pnl": 41514,
+ "year_return_pct": 27.7,
  "benchmarks": [
   {
    "key": "sp500",
    "name": "S&P 500",
    "symbol": "^SP500TR",
-   "year_pct": 9.3
+   "year_pct": 9.4
   },
   {
    "key": "ftse100",
@@ -49,25 +49,25 @@
    "entry_date": "2026-11-09",
    "entry_price": 39.88,
    "currency": "USD",
-   "price": 33.345,
-   "price_time": "2026-12-28T16:45Z",
+   "price": 33.39,
+   "price_time": "2026-12-28T17:29Z",
    "days_held": 49,
    "dividends": 0.41,
-   "return_pct": 15.4,
+   "return_pct": 15.2,
    "capital": 50000,
    "weight_pct": 5.0,
-   "pnl": 7679,
+   "pnl": 7623,
    "year_base": null,
    "year_dividends": 0.41,
-   "year_pnl": 7679,
+   "year_pnl": 7623,
    "versus": {
     "sp500": {
-     "index_pct": -1.8,
-     "difference_pts": 17.2
+     "index_pct": -1.7,
+     "difference_pts": 16.9
     },
     "ftse100": {
      "index_pct": 1.8,
-     "difference_pts": 13.6
+     "difference_pts": 13.4
     }
    },
    "intro": "A strong operating business with a capital allocation problem.",
@@ -80,25 +80,25 @@
    "entry_date": "2025-05-09",
    "entry_price": 73.5,
    "currency": "EUR",
-   "price": 97.8,
-   "price_time": "2026-12-28T16:29Z",
+   "price": 97.76,
+   "price_time": "2026-12-28T16:35Z",
    "days_held": 598,
    "dividends": 1.05,
-   "return_pct": 34.5,
+   "return_pct": 34.4,
    "capital": 100000,
    "weight_pct": 10.0,
-   "pnl": 34490,
+   "pnl": 34435,
    "year_base": 73.4,
    "year_dividends": 0.55,
-   "year_pnl": 33946,
+   "year_pnl": 33891,
    "versus": {
     "sp500": {
-     "index_pct": 33.3,
-     "difference_pts": 1.2
+     "index_pct": 33.5,
+     "difference_pts": 0.9
     },
     "ftse100": {
      "index_pct": 34.8,
-     "difference_pts": -0.3
+     "difference_pts": -0.4
     }
    },
    "intro": "German maker of defence and security sensors, based near Munich. Introduction to follow.",
