@@ -1,7 +1,7 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-28T18:59Z",
+ "updated": "2026-12-28T19:43Z",
  "value": 1041801,
  "pnl": 41801,
  "pnl_pct": 4.2,
@@ -9,8 +9,8 @@
  "invested_return_pct": 27.9,
  "total_versus": {
   "sp500": {
-   "index_pct": 21.9,
-   "difference_pts": 6.0
+   "index_pct": 22.0,
+   "difference_pts": 5.9
   },
   "ftse100": {
    "index_pct": 23.8,
@@ -31,7 +31,7 @@
    "key": "sp500",
    "name": "S&P 500",
    "symbol": "^SP500TR",
-   "year_pct": 9.5
+   "year_pct": 9.7
   },
   {
    "key": "ftse100",
@@ -40,7 +40,7 @@
    "year_pct": 13.8
   }
  ],
- "benchmark_year_average_pct": 11.7,
+ "benchmark_year_average_pct": 11.8,
  "positions": [
   {
    "name": "Nike",
@@ -50,7 +50,7 @@
    "entry_price": 39.88,
    "currency": "USD",
    "price": 33.595,
-   "price_time": "2026-12-28T18:59Z",
+   "price_time": "2026-12-28T19:43Z",
    "days_held": 49,
    "dividends": 0.41,
    "return_pct": 14.7,
@@ -62,8 +62,8 @@
    "year_pnl": 7366,
    "versus": {
     "sp500": {
-     "index_pct": -1.6,
-     "difference_pts": 16.3
+     "index_pct": -1.5,
+     "difference_pts": 16.2
     },
     "ftse100": {
      "index_pct": 1.8,
@@ -93,8 +93,8 @@
    "year_pnl": 33891,
    "versus": {
     "sp500": {
-     "index_pct": 33.6,
-     "difference_pts": 0.8
+     "index_pct": 33.7,
+     "difference_pts": 0.7
     },
     "ftse100": {
      "index_pct": 34.8,
