@@ -1,9 +1,9 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-28T20:20Z",
- "value": 1041625,
- "pnl": 41625,
+ "updated": "2026-12-28T20:59Z",
+ "value": 1041688,
+ "pnl": 41688,
  "pnl_pct": 4.2,
  "invested": 150000,
  "invested_return_pct": 27.8,
@@ -24,7 +24,7 @@
  "net_pct": 5.0,
  "cash_pct": 85.0,
  "year": 2026,
- "year_pnl": 41081,
+ "year_pnl": 41144,
  "year_return_pct": 27.4,
  "benchmarks": [
   {
@@ -49,25 +49,25 @@
    "entry_date": "2026-11-09",
    "entry_price": 39.88,
    "currency": "USD",
-   "price": 33.735,
-   "price_time": "2026-12-28T20:20Z",
+   "price": 33.685,
+   "price_time": "2026-12-28T20:59Z",
    "days_held": 49,
    "dividends": 0.41,
-   "return_pct": 14.4,
+   "return_pct": 14.5,
    "capital": 50000,
    "weight_pct": 5.0,
-   "pnl": 7190,
+   "pnl": 7253,
    "year_base": null,
    "year_dividends": 0.41,
-   "year_pnl": 7190,
+   "year_pnl": 7253,
    "versus": {
     "sp500": {
      "index_pct": -1.5,
-     "difference_pts": 15.9
+     "difference_pts": 16.0
     },
     "ftse100": {
      "index_pct": 1.8,
-     "difference_pts": 12.6
+     "difference_pts": 12.7
     }
    },
    "intro": "A strong operating business with a capital allocation problem.",
