@@ -1,20 +1,20 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-28T08:07Z",
- "value": 1040224,
- "pnl": 40224,
- "pnl_pct": 4.0,
+ "updated": "2026-12-28T09:18Z",
+ "value": 1041095,
+ "pnl": 41095,
+ "pnl_pct": 4.1,
  "invested": 150000,
- "invested_return_pct": 26.8,
+ "invested_return_pct": 27.4,
  "total_versus": {
   "sp500": {
    "index_pct": 22.1,
-   "difference_pts": 4.7
+   "difference_pts": 5.3
   },
   "ftse100": {
-   "index_pct": 23.6,
-   "difference_pts": 3.2
+   "index_pct": 23.8,
+   "difference_pts": 3.6
   }
  },
  "longs": 1,
@@ -24,8 +24,8 @@
  "net_pct": 5.0,
  "cash_pct": 85.0,
  "year": 2026,
- "year_pnl": 39680,
- "year_return_pct": 26.5,
+ "year_pnl": 40551,
+ "year_return_pct": 27.0,
  "benchmarks": [
   {
    "key": "sp500",
@@ -37,7 +37,7 @@
    "key": "ftse100",
    "name": "FTSE 100",
    "symbol": "CUKX.L",
-   "year_pct": 13.7
+   "year_pct": 13.8
   }
  ],
  "benchmark_year_average_pct": 11.8,
@@ -66,8 +66,8 @@
      "difference_pts": 16.9
     },
     "ftse100": {
-     "index_pct": 1.7,
-     "difference_pts": 13.8
+     "index_pct": 1.8,
+     "difference_pts": 13.7
     }
    },
    "intro": "A strong operating business with a capital allocation problem.",
@@ -80,25 +80,25 @@
    "entry_date": "2025-05-09",
    "entry_price": 73.5,
    "currency": "EUR",
-   "price": 96.32,
-   "price_time": "2026-12-28T08:07Z",
+   "price": 96.96,
+   "price_time": "2026-12-28T09:18Z",
    "days_held": 598,
    "dividends": 1.05,
-   "return_pct": 32.5,
+   "return_pct": 33.3,
    "capital": 100000,
    "weight_pct": 10.0,
-   "pnl": 32476,
+   "pnl": 33347,
    "year_base": 73.4,
    "year_dividends": 0.55,
-   "year_pnl": 31932,
+   "year_pnl": 32803,
    "versus": {
     "sp500": {
      "index_pct": 33.9,
-     "difference_pts": -1.4
+     "difference_pts": -0.6
     },
     "ftse100": {
-     "index_pct": 34.6,
-     "difference_pts": -2.1
+     "index_pct": 34.8,
+     "difference_pts": -1.5
     }
    },
    "intro": "German maker of defence and security sensors, based near Munich. Introduction to follow.",
