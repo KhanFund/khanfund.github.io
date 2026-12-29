@@ -1,20 +1,20 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-29T09:44Z",
- "value": 1043315,
- "pnl": 43315,
- "pnl_pct": 4.3,
+ "updated": "2026-12-29T10:28Z",
+ "value": 1042417,
+ "pnl": 42417,
+ "pnl_pct": 4.2,
  "invested": 150000,
- "invested_return_pct": 28.9,
+ "invested_return_pct": 28.3,
  "total_versus": {
   "sp500": {
    "index_pct": 22.0,
-   "difference_pts": 6.9
+   "difference_pts": 6.3
   },
   "ftse100": {
-   "index_pct": 23.7,
-   "difference_pts": 5.2
+   "index_pct": 23.5,
+   "difference_pts": 4.8
   }
  },
  "longs": 1,
@@ -24,8 +24,8 @@
  "net_pct": 5.0,
  "cash_pct": 85.0,
  "year": 2026,
- "year_pnl": 42771,
- "year_return_pct": 28.5,
+ "year_pnl": 41873,
+ "year_return_pct": 27.9,
  "benchmarks": [
   {
    "key": "sp500",
@@ -37,10 +37,10 @@
    "key": "ftse100",
    "name": "FTSE 100",
    "symbol": "CUKX.L",
-   "year_pct": 13.8
+   "year_pct": 13.6
   }
  ],
- "benchmark_year_average_pct": 11.7,
+ "benchmark_year_average_pct": 11.6,
  "positions": [
   {
    "name": "Nike",
@@ -66,8 +66,8 @@
      "difference_pts": 16.0
     },
     "ftse100": {
-     "index_pct": 1.8,
-     "difference_pts": 12.7
+     "index_pct": 1.6,
+     "difference_pts": 12.9
     }
    },
    "intro": "A strong operating business with a capital allocation problem.",
@@ -80,25 +80,25 @@
    "entry_date": "2025-05-09",
    "entry_price": 73.5,
    "currency": "EUR",
-   "price": 98.96,
-   "price_time": "2026-12-29T09:44Z",
+   "price": 98.3,
+   "price_time": "2026-12-29T10:28Z",
    "days_held": 599,
    "dividends": 1.05,
-   "return_pct": 36.1,
+   "return_pct": 35.2,
    "capital": 100000,
    "weight_pct": 10.0,
-   "pnl": 36068,
+   "pnl": 35170,
    "year_base": 73.4,
    "year_dividends": 0.55,
-   "year_pnl": 35524,
+   "year_pnl": 34626,
    "versus": {
     "sp500": {
      "index_pct": 33.7,
-     "difference_pts": 2.4
+     "difference_pts": 1.5
     },
     "ftse100": {
-     "index_pct": 34.7,
-     "difference_pts": 1.4
+     "index_pct": 34.5,
+     "difference_pts": 0.7
     }
    },
    "intro": "German maker of defence and security sensors, based near Munich. Introduction to follow.",
