@@ -1,20 +1,20 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-29T08:50Z",
- "value": 1043206,
- "pnl": 43206,
+ "updated": "2026-12-29T09:44Z",
+ "value": 1043315,
+ "pnl": 43315,
  "pnl_pct": 4.3,
  "invested": 150000,
- "invested_return_pct": 28.8,
+ "invested_return_pct": 28.9,
  "total_versus": {
   "sp500": {
    "index_pct": 22.0,
-   "difference_pts": 6.8
+   "difference_pts": 6.9
   },
   "ftse100": {
-   "index_pct": 23.8,
-   "difference_pts": 5.0
+   "index_pct": 23.7,
+   "difference_pts": 5.2
   }
  },
  "longs": 1,
@@ -24,8 +24,8 @@
  "net_pct": 5.0,
  "cash_pct": 85.0,
  "year": 2026,
- "year_pnl": 42662,
- "year_return_pct": 28.4,
+ "year_pnl": 42771,
+ "year_return_pct": 28.5,
  "benchmarks": [
   {
    "key": "sp500",
@@ -66,8 +66,8 @@
      "difference_pts": 16.0
     },
     "ftse100": {
-     "index_pct": 1.9,
-     "difference_pts": 12.6
+     "index_pct": 1.8,
+     "difference_pts": 12.7
     }
    },
    "intro": "A strong operating business with a capital allocation problem.",
@@ -80,25 +80,25 @@
    "entry_date": "2025-05-09",
    "entry_price": 73.5,
    "currency": "EUR",
-   "price": 98.88,
-   "price_time": "2026-12-29T08:50Z",
+   "price": 98.96,
+   "price_time": "2026-12-29T09:44Z",
    "days_held": 599,
    "dividends": 1.05,
-   "return_pct": 36.0,
+   "return_pct": 36.1,
    "capital": 100000,
    "weight_pct": 10.0,
-   "pnl": 35959,
+   "pnl": 36068,
    "year_base": 73.4,
    "year_dividends": 0.55,
-   "year_pnl": 35415,
+   "year_pnl": 35524,
    "versus": {
     "sp500": {
      "index_pct": 33.7,
-     "difference_pts": 2.3
+     "difference_pts": 2.4
     },
     "ftse100": {
-     "index_pct": 34.8,
-     "difference_pts": 1.2
+     "index_pct": 34.7,
+     "difference_pts": 1.4
     }
    },
    "intro": "German maker of defence and security sensors, based near Munich. Introduction to follow.",
