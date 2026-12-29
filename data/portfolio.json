@@ -1,20 +1,20 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-29T15:40Z",
- "value": 1042593,
- "pnl": 42593,
+ "updated": "2026-12-29T16:30Z",
+ "value": 1042793,
+ "pnl": 42793,
  "pnl_pct": 4.3,
  "invested": 150000,
- "invested_return_pct": 28.4,
+ "invested_return_pct": 28.5,
  "total_versus": {
   "sp500": {
-   "index_pct": 21.7,
-   "difference_pts": 6.7
+   "index_pct": 21.6,
+   "difference_pts": 6.9
   },
   "ftse100": {
-   "index_pct": 23.5,
-   "difference_pts": 4.9
+   "index_pct": 23.7,
+   "difference_pts": 4.8
   }
  },
  "longs": 1,
@@ -24,20 +24,20 @@
  "net_pct": 5.0,
  "cash_pct": 85.0,
  "year": 2026,
- "year_pnl": 42049,
- "year_return_pct": 28.0,
+ "year_pnl": 42249,
+ "year_return_pct": 28.2,
  "benchmarks": [
   {
    "key": "sp500",
    "name": "S&P 500",
    "symbol": "^SP500TR",
-   "year_pct": 9.4
+   "year_pct": 9.3
   },
   {
    "key": "ftse100",
    "name": "FTSE 100",
    "symbol": "CUKX.L",
-   "year_pct": 13.6
+   "year_pct": 13.7
   }
  ],
  "benchmark_year_average_pct": 11.5,
@@ -49,25 +49,25 @@
    "entry_date": "2026-11-09",
    "entry_price": 39.88,
    "currency": "USD",
-   "price": 33.745,
-   "price_time": "2026-12-29T15:40Z",
+   "price": 33.585,
+   "price_time": "2026-12-29T16:30Z",
    "days_held": 50,
    "dividends": 0.41,
-   "return_pct": 14.4,
+   "return_pct": 14.8,
    "capital": 50000,
    "weight_pct": 5.0,
-   "pnl": 7178,
+   "pnl": 7378,
    "year_base": null,
    "year_dividends": 0.41,
-   "year_pnl": 7178,
+   "year_pnl": 7378,
    "versus": {
     "sp500": {
-     "index_pct": -1.7,
-     "difference_pts": 16.1
+     "index_pct": -1.8,
+     "difference_pts": 16.6
     },
     "ftse100": {
-     "index_pct": 1.6,
-     "difference_pts": 12.8
+     "index_pct": 1.8,
+     "difference_pts": 13.0
     }
    },
    "intro": "A strong operating business with a capital allocation problem.",
@@ -81,7 +81,7 @@
    "entry_price": 73.5,
    "currency": "EUR",
    "price": 98.48,
-   "price_time": "2026-12-29T15:24Z",
+   "price_time": "2026-12-29T16:14Z",
    "days_held": 599,
    "dividends": 1.05,
    "return_pct": 35.4,
@@ -93,12 +93,12 @@
    "year_pnl": 34871,
    "versus": {
     "sp500": {
-     "index_pct": 33.4,
-     "difference_pts": 2.0
+     "index_pct": 33.3,
+     "difference_pts": 2.1
     },
     "ftse100": {
-     "index_pct": 34.5,
-     "difference_pts": 0.9
+     "index_pct": 34.7,
+     "difference_pts": 0.7
     }
    },
    "intro": "German maker of defence and security sensors, based near Munich. Introduction to follow.",
