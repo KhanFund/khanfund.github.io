@@ -1,20 +1,20 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-29T10:28Z",
- "value": 1042417,
- "pnl": 42417,
- "pnl_pct": 4.2,
+ "updated": "2026-12-29T11:13Z",
+ "value": 1042608,
+ "pnl": 42608,
+ "pnl_pct": 4.3,
  "invested": 150000,
- "invested_return_pct": 28.3,
+ "invested_return_pct": 28.4,
  "total_versus": {
   "sp500": {
    "index_pct": 22.0,
-   "difference_pts": 6.3
+   "difference_pts": 6.4
   },
   "ftse100": {
-   "index_pct": 23.5,
-   "difference_pts": 4.8
+   "index_pct": 23.7,
+   "difference_pts": 4.7
   }
  },
  "longs": 1,
@@ -24,8 +24,8 @@
  "net_pct": 5.0,
  "cash_pct": 85.0,
  "year": 2026,
- "year_pnl": 41873,
- "year_return_pct": 27.9,
+ "year_pnl": 42063,
+ "year_return_pct": 28.0,
  "benchmarks": [
   {
    "key": "sp500",
@@ -37,7 +37,7 @@
    "key": "ftse100",
    "name": "FTSE 100",
    "symbol": "CUKX.L",
-   "year_pct": 13.6
+   "year_pct": 13.7
   }
  ],
  "benchmark_year_average_pct": 11.6,
@@ -66,8 +66,8 @@
      "difference_pts": 16.0
     },
     "ftse100": {
-     "index_pct": 1.6,
-     "difference_pts": 12.9
+     "index_pct": 1.7,
+     "difference_pts": 12.8
     }
    },
    "intro": "A strong operating business with a capital allocation problem.",
@@ -80,24 +80,24 @@
    "entry_date": "2025-05-09",
    "entry_price": 73.5,
    "currency": "EUR",
-   "price": 98.3,
-   "price_time": "2026-12-29T10:28Z",
+   "price": 98.44,
+   "price_time": "2026-12-29T11:13Z",
    "days_held": 599,
    "dividends": 1.05,
-   "return_pct": 35.2,
+   "return_pct": 35.4,
    "capital": 100000,
    "weight_pct": 10.0,
-   "pnl": 35170,
+   "pnl": 35361,
    "year_base": 73.4,
    "year_dividends": 0.55,
-   "year_pnl": 34626,
+   "year_pnl": 34816,
    "versus": {
     "sp500": {
      "index_pct": 33.7,
-     "difference_pts": 1.5
+     "difference_pts": 1.7
     },
     "ftse100": {
-     "index_pct": 34.5,
+     "index_pct": 34.7,
      "difference_pts": 0.7
     }
    },
