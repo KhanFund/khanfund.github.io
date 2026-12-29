@@ -1,9 +1,9 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-29T17:18Z",
- "value": 1043007,
- "pnl": 43007,
+ "updated": "2026-12-29T18:07Z",
+ "value": 1042994,
+ "pnl": 42994,
  "pnl_pct": 4.3,
  "invested": 150000,
  "invested_return_pct": 28.7,
@@ -24,7 +24,7 @@
  "net_pct": 5.0,
  "cash_pct": 85.0,
  "year": 2026,
- "year_pnl": 42463,
+ "year_pnl": 42450,
  "year_return_pct": 28.3,
  "benchmarks": [
   {
@@ -49,17 +49,17 @@
    "entry_date": "2026-11-09",
    "entry_price": 39.88,
    "currency": "USD",
-   "price": 33.675,
-   "price_time": "2026-12-29T17:18Z",
+   "price": 33.685,
+   "price_time": "2026-12-29T18:07Z",
    "days_held": 50,
    "dividends": 0.41,
    "return_pct": 14.5,
    "capital": 50000,
    "weight_pct": 5.0,
-   "pnl": 7266,
+   "pnl": 7253,
    "year_base": null,
    "year_dividends": 0.41,
-   "year_pnl": 7266,
+   "year_pnl": 7253,
    "versus": {
     "sp500": {
      "index_pct": -1.9,
