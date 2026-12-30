@@ -1,20 +1,20 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-30T11:34Z",
- "value": 1042619,
- "pnl": 42619,
+ "updated": "2026-12-30T12:27Z",
+ "value": 1043163,
+ "pnl": 43163,
  "pnl_pct": 4.3,
  "invested": 150000,
- "invested_return_pct": 28.4,
+ "invested_return_pct": 28.8,
  "total_versus": {
   "sp500": {
    "index_pct": 21.5,
-   "difference_pts": 6.9
+   "difference_pts": 7.3
   },
   "ftse100": {
    "index_pct": 23.8,
-   "difference_pts": 4.6
+   "difference_pts": 5.0
   }
  },
  "longs": 1,
@@ -24,8 +24,8 @@
  "net_pct": 5.0,
  "cash_pct": 85.0,
  "year": 2026,
- "year_pnl": 42075,
- "year_return_pct": 28.1,
+ "year_pnl": 42619,
+ "year_return_pct": 28.4,
  "benchmarks": [
   {
    "key": "sp500",
@@ -37,7 +37,7 @@
    "key": "ftse100",
    "name": "FTSE 100",
    "symbol": "CUKX.L",
-   "year_pct": 13.9
+   "year_pct": 13.8
   }
  ],
  "benchmark_year_average_pct": 11.6,
@@ -80,25 +80,25 @@
    "entry_date": "2025-05-09",
    "entry_price": 73.5,
    "currency": "EUR",
-   "price": 98.2,
-   "price_time": "2026-12-30T11:34Z",
+   "price": 98.6,
+   "price_time": "2026-12-30T12:27Z",
    "days_held": 600,
    "dividends": 1.05,
-   "return_pct": 35.0,
+   "return_pct": 35.6,
    "capital": 100000,
    "weight_pct": 10.0,
-   "pnl": 35034,
+   "pnl": 35578,
    "year_base": 73.4,
    "year_dividends": 0.55,
-   "year_pnl": 34490,
+   "year_pnl": 35034,
    "versus": {
     "sp500": {
      "index_pct": 33.2,
-     "difference_pts": 1.8
+     "difference_pts": 2.4
     },
     "ftse100": {
      "index_pct": 34.8,
-     "difference_pts": 0.2
+     "difference_pts": 0.8
     }
    },
    "intro": "German maker of defence and security sensors, based near Munich. Introduction to follow.",
