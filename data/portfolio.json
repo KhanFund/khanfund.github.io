@@ -1,20 +1,20 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-30T16:19Z",
- "value": 1044217,
- "pnl": 44217,
+ "updated": "2026-12-30T17:14Z",
+ "value": 1044311,
+ "pnl": 44311,
  "pnl_pct": 4.4,
  "invested": 150000,
  "invested_return_pct": 29.5,
  "total_versus": {
   "sp500": {
-   "index_pct": 20.9,
-   "difference_pts": 8.6
+   "index_pct": 20.8,
+   "difference_pts": 8.7
   },
   "ftse100": {
-   "index_pct": 23.8,
-   "difference_pts": 5.7
+   "index_pct": 23.7,
+   "difference_pts": 5.8
   }
  },
  "longs": 1,
@@ -24,23 +24,23 @@
  "net_pct": 5.0,
  "cash_pct": 85.0,
  "year": 2026,
- "year_pnl": 43673,
- "year_return_pct": 29.1,
+ "year_pnl": 43767,
+ "year_return_pct": 29.2,
  "benchmarks": [
   {
    "key": "sp500",
    "name": "S&P 500",
    "symbol": "^SP500TR",
-   "year_pct": 8.7
+   "year_pct": 8.6
   },
   {
    "key": "ftse100",
    "name": "FTSE 100",
    "symbol": "CUKX.L",
-   "year_pct": 13.9
+   "year_pct": 13.8
   }
  ],
- "benchmark_year_average_pct": 11.3,
+ "benchmark_year_average_pct": 11.2,
  "positions": [
   {
    "name": "Nike",
@@ -49,25 +49,25 @@
    "entry_date": "2026-11-09",
    "entry_price": 39.88,
    "currency": "USD",
-   "price": 32.775,
-   "price_time": "2026-12-30T16:19Z",
+   "price": 32.7,
+   "price_time": "2026-12-30T17:14Z",
    "days_held": 51,
    "dividends": 0.41,
-   "return_pct": 16.8,
+   "return_pct": 17.0,
    "capital": 50000,
    "weight_pct": 5.0,
-   "pnl": 8394,
+   "pnl": 8488,
    "year_base": null,
    "year_dividends": 0.41,
-   "year_pnl": 8394,
+   "year_pnl": 8488,
    "versus": {
     "sp500": {
-     "index_pct": -2.4,
-     "difference_pts": 19.2
+     "index_pct": -2.5,
+     "difference_pts": 19.5
     },
     "ftse100": {
-     "index_pct": 1.9,
-     "difference_pts": 14.9
+     "index_pct": 1.8,
+     "difference_pts": 15.2
     }
    },
    "intro": "A strong operating business with a capital allocation problem.",
@@ -93,12 +93,12 @@
    "year_pnl": 35279,
    "versus": {
     "sp500": {
-     "index_pct": 32.5,
-     "difference_pts": 3.3
+     "index_pct": 32.4,
+     "difference_pts": 3.4
     },
     "ftse100": {
-     "index_pct": 34.8,
-     "difference_pts": 1.0
+     "index_pct": 34.7,
+     "difference_pts": 1.1
     }
    },
    "intro": "German maker of defence and security sensors, based near Munich. Introduction to follow.",
