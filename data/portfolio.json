@@ -1,20 +1,20 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-31T15:20Z",
- "value": 1044756,
- "pnl": 44756,
+ "updated": "2026-12-31T16:15Z",
+ "value": 1044982,
+ "pnl": 44982,
  "pnl_pct": 4.5,
  "invested": 150000,
- "invested_return_pct": 29.8,
+ "invested_return_pct": 30.0,
  "total_versus": {
   "sp500": {
-   "index_pct": 19.8,
-   "difference_pts": 10.0
+   "index_pct": 19.2,
+   "difference_pts": 10.8
   },
   "ftse100": {
    "index_pct": 23.7,
-   "difference_pts": 6.1
+   "difference_pts": 6.3
   }
  },
  "longs": 1,
@@ -24,14 +24,14 @@
  "net_pct": 5.0,
  "cash_pct": 85.0,
  "year": 2026,
- "year_pnl": 44212,
- "year_return_pct": 29.5,
+ "year_pnl": 44438,
+ "year_return_pct": 29.6,
  "benchmarks": [
   {
    "key": "sp500",
    "name": "S&P 500",
    "symbol": "^SP500TR",
-   "year_pct": 7.7
+   "year_pct": 7.1
   },
   {
    "key": "ftse100",
@@ -40,7 +40,7 @@
    "year_pct": 13.8
   }
  ],
- "benchmark_year_average_pct": 10.8,
+ "benchmark_year_average_pct": 10.4,
  "positions": [
   {
    "name": "Nike",
@@ -49,25 +49,25 @@
    "entry_date": "2026-11-09",
    "entry_price": 39.88,
    "currency": "USD",
-   "price": 32.345,
-   "price_time": "2026-12-31T15:20Z",
+   "price": 32.165,
+   "price_time": "2026-12-31T16:15Z",
    "days_held": 52,
    "dividends": 0.41,
-   "return_pct": 17.9,
+   "return_pct": 18.3,
    "capital": 50000,
    "weight_pct": 5.0,
-   "pnl": 8933,
+   "pnl": 9159,
    "year_base": null,
    "year_dividends": 0.41,
-   "year_pnl": 8933,
+   "year_pnl": 9159,
    "versus": {
     "sp500": {
-     "index_pct": -3.3,
-     "difference_pts": 21.2
+     "index_pct": -3.8,
+     "difference_pts": 22.1
     },
     "ftse100": {
      "index_pct": 1.8,
-     "difference_pts": 16.1
+     "difference_pts": 16.5
     }
    },
    "intro": "A strong operating business with a capital allocation problem.",
@@ -93,8 +93,8 @@
    "year_pnl": 35279,
    "versus": {
     "sp500": {
-     "index_pct": 31.3,
-     "difference_pts": 4.5
+     "index_pct": 30.7,
+     "difference_pts": 5.1
     },
     "ftse100": {
      "index_pct": 34.7,
