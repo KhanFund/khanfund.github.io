@@ -37,7 +37,7 @@
    "key": "ftse100",
    "name": "FTSE 100",
    "symbol": "CUKX.L",
-   "year_pct": 13.9
+   "year_pct": 13.8
   }
  ],
  "benchmark_year_average_pct": 11.1,
@@ -66,8 +66,8 @@
      "difference_pts": 20.3
     },
     "ftse100": {
-     "index_pct": 1.9,
-     "difference_pts": 15.7
+     "index_pct": 1.8,
+     "difference_pts": 15.8
     }
    },
    "intro": "A strong operating business with a capital allocation problem.",
