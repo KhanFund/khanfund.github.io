@@ -1,20 +1,20 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-31T17:39Z",
- "value": 1044894,
- "pnl": 44894,
+ "updated": "2026-12-31T18:22Z",
+ "value": 1044944,
+ "pnl": 44944,
  "pnl_pct": 4.5,
  "invested": 150000,
- "invested_return_pct": 29.9,
+ "invested_return_pct": 30.0,
  "total_versus": {
   "sp500": {
-   "index_pct": 18.8,
+   "index_pct": 18.9,
    "difference_pts": 11.1
   },
   "ftse100": {
    "index_pct": 23.7,
-   "difference_pts": 6.2
+   "difference_pts": 6.3
   }
  },
  "longs": 1,
@@ -24,14 +24,14 @@
  "net_pct": 5.0,
  "cash_pct": 85.0,
  "year": 2026,
- "year_pnl": 44350,
+ "year_pnl": 44400,
  "year_return_pct": 29.6,
  "benchmarks": [
   {
    "key": "sp500",
    "name": "S&P 500",
    "symbol": "^SP500TR",
-   "year_pct": 6.8
+   "year_pct": 6.9
   },
   {
    "key": "ftse100",
@@ -40,7 +40,7 @@
    "year_pct": 13.8
   }
  ],
- "benchmark_year_average_pct": 10.3,
+ "benchmark_year_average_pct": 10.4,
  "positions": [
   {
    "name": "Nike",
@@ -49,25 +49,25 @@
    "entry_date": "2026-11-09",
    "entry_price": 39.88,
    "currency": "USD",
-   "price": 32.235,
-   "price_time": "2026-12-31T17:39Z",
+   "price": 32.195,
+   "price_time": "2026-12-31T18:22Z",
    "days_held": 52,
    "dividends": 0.41,
-   "return_pct": 18.1,
+   "return_pct": 18.2,
    "capital": 50000,
    "weight_pct": 5.0,
-   "pnl": 9071,
+   "pnl": 9121,
    "year_base": null,
    "year_dividends": 0.41,
-   "year_pnl": 9071,
+   "year_pnl": 9121,
    "versus": {
     "sp500": {
-     "index_pct": -4.1,
+     "index_pct": -4.0,
      "difference_pts": 22.2
     },
     "ftse100": {
      "index_pct": 1.8,
-     "difference_pts": 16.3
+     "difference_pts": 16.4
     }
    },
    "intro": "A strong operating business with a capital allocation problem.",
@@ -93,8 +93,8 @@
    "year_pnl": 35279,
    "versus": {
     "sp500": {
-     "index_pct": 30.2,
-     "difference_pts": 5.6
+     "index_pct": 30.3,
+     "difference_pts": 5.5
     },
     "ftse100": {
      "index_pct": 34.7,
