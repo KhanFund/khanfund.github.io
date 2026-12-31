@@ -37,10 +37,10 @@
    "key": "ftse100",
    "name": "FTSE 100",
    "symbol": "CUKX.L",
-   "year_pct": 13.8
+   "year_pct": 13.7
   }
  ],
- "benchmark_year_average_pct": 11.1,
+ "benchmark_year_average_pct": 11.0,
  "positions": [
   {
    "name": "Nike",
