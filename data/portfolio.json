@@ -1,16 +1,16 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-31T16:15Z",
- "value": 1044982,
- "pnl": 44982,
+ "updated": "2026-12-31T16:59Z",
+ "value": 1044975,
+ "pnl": 44975,
  "pnl_pct": 4.5,
  "invested": 150000,
  "invested_return_pct": 30.0,
  "total_versus": {
   "sp500": {
-   "index_pct": 19.2,
-   "difference_pts": 10.8
+   "index_pct": 19.1,
+   "difference_pts": 10.9
   },
   "ftse100": {
    "index_pct": 23.7,
@@ -24,7 +24,7 @@
  "net_pct": 5.0,
  "cash_pct": 85.0,
  "year": 2026,
- "year_pnl": 44438,
+ "year_pnl": 44431,
  "year_return_pct": 29.6,
  "benchmarks": [
   {
@@ -49,17 +49,17 @@
    "entry_date": "2026-11-09",
    "entry_price": 39.88,
    "currency": "USD",
-   "price": 32.165,
-   "price_time": "2026-12-31T16:15Z",
+   "price": 32.17,
+   "price_time": "2026-12-31T16:59Z",
    "days_held": 52,
    "dividends": 0.41,
    "return_pct": 18.3,
    "capital": 50000,
    "weight_pct": 5.0,
-   "pnl": 9159,
+   "pnl": 9152,
    "year_base": null,
    "year_dividends": 0.41,
-   "year_pnl": 9159,
+   "year_pnl": 9152,
    "versus": {
     "sp500": {
      "index_pct": -3.8,
@@ -93,8 +93,8 @@
    "year_pnl": 35279,
    "versus": {
     "sp500": {
-     "index_pct": 30.7,
-     "difference_pts": 5.1
+     "index_pct": 30.6,
+     "difference_pts": 5.2
     },
     "ftse100": {
      "index_pct": 34.7,
