@@ -13,8 +13,8 @@
    "difference_pts": 9.2
   },
   "ftse100": {
-   "index_pct": 23.8,
-   "difference_pts": 5.9
+   "index_pct": 23.7,
+   "difference_pts": 6.0
   }
  },
  "longs": 1,
@@ -97,8 +97,8 @@
      "difference_pts": 3.7
     },
     "ftse100": {
-     "index_pct": 34.8,
-     "difference_pts": 1.0
+     "index_pct": 34.7,
+     "difference_pts": 1.1
     }
    },
    "intro": "German maker of defence and security sensors, based near Munich. Introduction to follow.",
