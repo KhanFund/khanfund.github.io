@@ -13,8 +13,8 @@
    "difference_pts": 9.2
   },
   "ftse100": {
-   "index_pct": 23.7,
-   "difference_pts": 6.0
+   "index_pct": 23.8,
+   "difference_pts": 5.9
   }
  },
  "longs": 1,
@@ -37,7 +37,7 @@
    "key": "ftse100",
    "name": "FTSE 100",
    "symbol": "CUKX.L",
-   "year_pct": 13.8
+   "year_pct": 13.9
   }
  ],
  "benchmark_year_average_pct": 11.1,
@@ -66,8 +66,8 @@
      "difference_pts": 20.3
     },
     "ftse100": {
-     "index_pct": 1.8,
-     "difference_pts": 15.8
+     "index_pct": 1.9,
+     "difference_pts": 15.7
     }
    },
    "intro": "A strong operating business with a capital allocation problem.",
@@ -97,8 +97,8 @@
      "difference_pts": 3.7
     },
     "ftse100": {
-     "index_pct": 34.7,
-     "difference_pts": 1.1
+     "index_pct": 34.8,
+     "difference_pts": 1.0
     }
    },
    "intro": "German maker of defence and security sensors, based near Munich. Introduction to follow.",
