@@ -1,20 +1,20 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-31T18:22Z",
- "value": 1044944,
- "pnl": 44944,
+ "updated": "2026-12-31T19:16Z",
+ "value": 1044794,
+ "pnl": 44794,
  "pnl_pct": 4.5,
  "invested": 150000,
- "invested_return_pct": 30.0,
+ "invested_return_pct": 29.9,
  "total_versus": {
   "sp500": {
-   "index_pct": 18.9,
-   "difference_pts": 11.1
+   "index_pct": 19.0,
+   "difference_pts": 10.9
   },
   "ftse100": {
    "index_pct": 23.7,
-   "difference_pts": 6.3
+   "difference_pts": 6.2
   }
  },
  "longs": 1,
@@ -24,14 +24,14 @@
  "net_pct": 5.0,
  "cash_pct": 85.0,
  "year": 2026,
- "year_pnl": 44400,
- "year_return_pct": 29.6,
+ "year_pnl": 44250,
+ "year_return_pct": 29.5,
  "benchmarks": [
   {
    "key": "sp500",
    "name": "S&P 500",
    "symbol": "^SP500TR",
-   "year_pct": 6.9
+   "year_pct": 7.0
   },
   {
    "key": "ftse100",
@@ -49,25 +49,25 @@
    "entry_date": "2026-11-09",
    "entry_price": 39.88,
    "currency": "USD",
-   "price": 32.195,
-   "price_time": "2026-12-31T18:22Z",
+   "price": 32.315,
+   "price_time": "2026-12-31T19:16Z",
    "days_held": 52,
    "dividends": 0.41,
-   "return_pct": 18.2,
+   "return_pct": 17.9,
    "capital": 50000,
    "weight_pct": 5.0,
-   "pnl": 9121,
+   "pnl": 8971,
    "year_base": null,
    "year_dividends": 0.41,
-   "year_pnl": 9121,
+   "year_pnl": 8971,
    "versus": {
     "sp500": {
-     "index_pct": -4.0,
-     "difference_pts": 22.2
+     "index_pct": -3.9,
+     "difference_pts": 21.8
     },
     "ftse100": {
      "index_pct": 1.8,
-     "difference_pts": 16.4
+     "difference_pts": 16.1
     }
    },
    "intro": "A strong operating business with a capital allocation problem.",
@@ -93,8 +93,8 @@
    "year_pnl": 35279,
    "versus": {
     "sp500": {
-     "index_pct": 30.3,
-     "difference_pts": 5.5
+     "index_pct": 30.5,
+     "difference_pts": 5.3
     },
     "ftse100": {
      "index_pct": 34.7,
