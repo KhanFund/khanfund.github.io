@@ -1,7 +1,7 @@
 {
  "currency": "USD",
  "start_capital": 1000000,
- "updated": "2026-12-31T20:59Z",
+ "updated": "2026-12-31T21:00Z",
  "value": 1044637,
  "pnl": 44637,
  "pnl_pct": 4.5,
@@ -50,7 +50,7 @@
    "entry_price": 39.88,
    "currency": "USD",
    "price": 32.44,
-   "price_time": "2026-12-31T20:59Z",
+   "price_time": "2026-12-31T21:00Z",
    "days_held": 52,
    "dividends": 0.41,
    "return_pct": 17.6,
